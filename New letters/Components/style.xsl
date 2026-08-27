@@ -10,6 +10,44 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
  .listing tr:hover td {background-color:#eee}
  .listing th {background-color:#f5f5f5 }
  h4{line-height: 0.2em}
+
+#messageHeader h1 {
+    padding: 1em;
+    background-color: #E5E4E2;
+}
+
+#allMessage {
+    padding: 1.75em;
+}
+
+#todaysDate {
+    float: right;
+}
+
+#loanInfo h2 {
+    margin-top: 1.75em;
+    font-size: 1.25em;
+}
+
+#loanInfo li {
+    margin-bottom: 1.5em;
+}
+
+#fineInfo li {
+    margin-bottom: 1.5em;
+}
+
+#footerComponent {
+    margin-top: 2em; font-size: 1.5em; color: white; background-color: dimgrey; padding: 1em;
+} 
+
+.work {
+    font-weight: bold;
+}
+
+.due {
+    font-weight: bold;
+}
  </style>
 </xsl:template>
 

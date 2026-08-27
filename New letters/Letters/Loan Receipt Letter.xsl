@@ -14,40 +14,7 @@
 	  	<title><xsl:value-of select="/notification_data/general_data/letter_name"/></title>
         <xsl:call-template name="generalStyle" />
         <style>
-            #messageHeader h1 {
-              padding: 1em;
-              background-color: #E5E4E2;
-            }
-            
-            #allMessage {
-              padding: 1.75em;
-            }
-            
-            #todaysDate {
-              float: right;
-            }
-            
-            #loanInfo h2 {
-              margin-top: 1.75em;
-              font-size: 1.25em;
-            }
-            
-            #loanInfo li {
-              margin-bottom: 1.5em;
-            }
 
-
-            #footerComponent {
-                margin-top: 2em; font-size: 1.5em; color: white; background-color: dimgrey; padding: 1em;
-            } 
-            
-            .work {
-                font-weight: bold;
-            }
-            
-            .due {
-                font-weight: bold;
-            }
             
         </style>
       </head>
@@ -78,8 +45,8 @@
                     <ol>
 					<xsl:for-each select="item_loans/overdue_and_lost_loan_notification_display/item_loan">
                         <li><span class="work"><xsl:value-of select="title"/></span><br />
-                        Borrowed: <xsl:value-of select="loan_date"/><br />
-                        <span class="due">Due: </span><xsl:value-of select="new_due_date_str"/></li>
+                        @@loan_date@@: <xsl:value-of select="loan_date"/><br />
+                        <span class="due">@@due_date@@: </span><xsl:value-of select="new_due_date_str"/></li>
                         <!--<td><xsl:value-of select="library_name"/></td>-->
                         <!--<td><xsl:value-of select="description"/></td>-->
 					</xsl:for-each>
