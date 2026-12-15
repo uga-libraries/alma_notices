@@ -38,12 +38,12 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
         <div class="messageArea">
           <div class="messageBody">
 
-            <p>@@the_item@@ <strong><em><xsl:value-of select="notification_data/phys_item_display/title"/></em></strong><br />
+            <p>@@the_item@@ <strong><em><xsl:value-of select="notification_data/phys_item_display/title"/></em></strong>
 			@@picked_up_by@@ <xsl:value-of select="notification_data/borrower/name"/></p>
 
 			<p>@@request_complete@@</p>
 
-
+            <br />
 				<p>@@sincerely@@</p>
 				<p>@@department@@</p>
 

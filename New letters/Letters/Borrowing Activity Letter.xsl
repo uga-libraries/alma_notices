@@ -61,7 +61,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 									<xsl:attribute name="style">
 										<xsl:call-template name="mainTableStyleCss" />
 									</xsl:attribute>
-											<h3><xsl:value-of select="organization_unit/name" /></h3>
+											<p><xsl:value-of select="organization_unit/name" /></p>
 						
 									
                                 <ol>
@@ -100,7 +100,7 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 									<xsl:attribute name="style">
 										<xsl:call-template name="mainTableStyleCss" />
 									</xsl:attribute>
-											<h3><xsl:value-of select="organization_unit/name" /></h3>
+											<p><xsl:value-of select="organization_unit/name" /></p>
 										
 									
 									
@@ -146,8 +146,8 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 				  
 	              	
 						<p><strong>@@total@@<xsl:value-of select="notification_data/total_fee"/></strong></p>
-	                   	<p><strong>@@please_pay_message@@</strong></p>
-						<br/><br/>
+	                   	<p>@@please_pay_message@@</p>
+						<br/>
 	                
 	              
 

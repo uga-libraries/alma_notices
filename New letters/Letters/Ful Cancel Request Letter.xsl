@@ -51,7 +51,7 @@
 							<xsl:if test="notification_data/request/start_time != ''">
 								
 									
-										<strong> @@start_time@@: </strong>
+										 @@start_time@@: 
 										<xsl:value-of select="notification_data/booking_start_time_str" />
 									
 								
@@ -59,7 +59,7 @@
 						<xsl:if test="notification_data/request/end_time != ''">
 								
 									
-										<strong> @@end_time@@: </strong>
+										 @@end_time@@: 
 										<xsl:value-of select="notification_data/booking_end_time_str" />
 									
 								
@@ -67,7 +67,7 @@
 						<xsl:if test="notification_data/request/note != ''">
 								
 									
-										<p><strong> @@request_note@@: </strong>
+										<p> @@request_note@@: 
 										<xsl:value-of select="notification_data/request/note" />
                                         </p>
 								
@@ -75,14 +75,14 @@
 							
 								
 									<p>
-                                    <strong> @@reason_deleting_request@@: </strong>
+                                     @@reason_deleting_request@@: 
 									<xsl:value-of select="notification_data/request/status_note_display" />
 								</p>
 							
 							<xsl:if test="notification_data/request/cancel_reason != ''">
 								
 									
-										<strong> @@request_cancellation_note@@: </strong>
+										 @@request_cancellation_note@@: 
 										<xsl:value-of select="notification_data/request/cancel_reason" />
 									
 								
